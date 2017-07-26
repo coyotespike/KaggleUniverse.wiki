@@ -2,3 +2,4 @@
 - [Dataquest tutorial on DigitalOcean and Docker](https://www.dataquest.io/blog/digitalocean-docker-data-science/)
 - [Tutorial on ranking 10% in first Kaggle competition](https://dnc1994.com/2016/05/rank-10-percent-in-first-kaggle-competition-en/)
 - [the Kaggle competition discussions](https://www.kaggle.com/c/web-traffic-time-series-forecasting/discussion)
+- [Docker-Jupyter page we cloned from](https://github.com/jupyter/docker-stacks/tree/master/scipy-notebook)
