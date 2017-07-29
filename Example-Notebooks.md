@@ -14,8 +14,8 @@
 
 - [SMAPE Weirdness](https://www.kaggle.com/cpmpml/smape-weirdness)
 
-- [Script to take into account vacation days] (https://www.kaggle.com/c/web-traffic-time-series-forecasting/discussion/36712)
+- [Script to take into account vacation days](https://www.kaggle.com/c/web-traffic-time-series-forecasting/discussion/36712)
 
-- [10 Day Prediction Gap Warning] (https://www.kaggle.com/c/web-traffic-time-series-forecasting/discussion/36352)
+- [10 Day Prediction Gap Warning](https://www.kaggle.com/c/web-traffic-time-series-forecasting/discussion/36352)
 
 - [Median Benchmark Script](https://www.kaggle.com/captcalculator/median-benchmark-lb-52-4)
